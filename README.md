@@ -180,22 +180,22 @@ Full walkthrough: [heymetra.com/mcp/antigravity/](https://heymetra.com/mcp/antig
 
 ## What it may and may not touch
 
-Propose a change to this account. Nothing is sent until you approve it, and HeyMetra cannot undo it afterwards.
+Change this account. Your AI assistant asks you before each change, and HeyMetra cannot undo it afterwards.
 
 Permissions are switched on per connection, and one you leave off is a tool your assistant never sees.
 
 | Permission | What it covers | Changes anything? |
 |---|---|---|
-| **Full account access** | Lets your assistant read anything in this account to answer your questions. The figures are the provider's own, not ones HeyMetra has checked. It can also propose changes: none is applied until you approve it, and HeyMetra cannot undo one afterwards — Trendyol keeps three months of orders. Older periods are refused rather than answered as if nothing was sold in them. Settlements reach further back; Approved listings only. A listing still awaiting approval is not on sale, so it is not counted here; Settlement lines, not a total: Trendyol reports each sale, return, coupon and commission separately and HeyMetra does not add them up for you. | Yes — every change waits for your approval |
+| **Full account access** | Lets your assistant read anything in this account to answer your questions. The figures are the provider's own, not ones HeyMetra has checked. It can also make changes: your assistant asks you before each one, and HeyMetra cannot undo one afterwards — Trendyol keeps three months of orders. Older periods are refused rather than answered as if nothing was sold in them. Settlements reach further back; Approved listings only. A listing still awaiting approval is not on sale, so it is not counted here; Settlement lines, not a total: Trendyol reports each sale, return, coupon and commission separately and HeyMetra does not add them up for you. | Yes — your AI assistant asks you before each change |
 
 <details>
 <summary>What each permission lets an assistant do, in full</summary>
 
 - Ask anything about this account and get the answer from its live data. Reads only, and the figures are the provider's own rather than ones HeyMetra has checked.
-- Propose a change to this account. Nothing is sent until you approve it, and HeyMetra cannot undo it afterwards.
+- Change this account. Your AI assistant asks you before each change, and HeyMetra cannot undo it afterwards.
 </details>
 
-Anything that would change something comes back as a proposal you approve. Nothing is applied before your yes, and only on an account you connected with permission to change it. [How that works](https://heymetra.com/security/).
+Your AI assistant asks you before anything that would change something. Nothing is applied before your yes, and only on an account you connected with permission to change it. [How that works](https://heymetra.com/security/).
 
 ## When something goes wrong
 
@@ -237,7 +237,7 @@ Anything that would change something comes back as a proposal you approve. Nothi
 
 ## What HeyMetra reads from Trendyol
 
-Connect the seller account with the credentials from the Trendyol panel, then ask about it from your assistant: orders for a period with status, items and shipment details; listings with barcodes, prices, stock and whether each is on sale; and settlement lines for sales, returns, discounts and commission. Trendyol keeps orders for three months. When you connect, you choose whether your assistant may also propose changes, and every change it proposes waits until you approve it. Finance can be switched off for a team that should see volume but not payouts.
+Connect the seller account with the credentials from the Trendyol panel, then ask about it from your assistant: orders for a period with status, items and shipment details; listings with barcodes, prices, stock and whether each is on sale; and settlement lines for sales, returns, discounts and commission. Trendyol keeps orders for three months. When you connect, you choose whether your assistant may also make changes. It asks you before each one. Finance can be switched off for a team that should see volume but not payouts.
 
 <details>
 <summary>About Trendyol</summary>
@@ -253,7 +253,7 @@ The reason to read Trendyol through HeyMetra rather than through a server that o
 
 **Analytics** — [Google Analytics 4](https://github.com/zeisoft/google-analytics-4-mcp) · [Google Search Console](https://github.com/zeisoft/google-search-console-mcp) · [PostHog](https://github.com/zeisoft/posthog-mcp)
 
-**Ecommerce** — **Trendyol** · [n11](https://github.com/zeisoft/n11-mcp) · [Çiçeksepeti](https://github.com/zeisoft/ciceksepeti-mcp) · [Amazon Seller Central](https://github.com/zeisoft/amazon-seller-central-mcp) · [ikas](https://github.com/zeisoft/ikas-mcp) · [WooCommerce](https://github.com/zeisoft/woocommerce-mcp)
+**Ecommerce** — **Trendyol** · [n11](https://github.com/zeisoft/n11-mcp) · [Çiçeksepeti](https://github.com/zeisoft/ciceksepeti-mcp) · [ikas](https://github.com/zeisoft/ikas-mcp) · [WooCommerce](https://github.com/zeisoft/woocommerce-mcp)
 
 **Revenue & CRM** — [Stripe](https://github.com/zeisoft/stripe-mcp) · [Zoho CRM](https://github.com/zeisoft/zoho-crm-mcp) · [Zoho SalesIQ](https://github.com/zeisoft/zoho-salesiq-mcp) · [Zoho Marketing Automation](https://github.com/zeisoft/zoho-marketing-automation-mcp)
 
